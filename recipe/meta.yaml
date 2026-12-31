@@ -3,7 +3,7 @@
 
 package:
   name: r-nlmixr2plot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4df8e17c96cbb8cd49bab6931ced531119ca242cf9132edaefbe16f604b966c9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
